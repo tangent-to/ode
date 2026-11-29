@@ -1,8 +1,7 @@
 # tangent/ode
 
-ODE integration for JavaScript (ESM). Browser-first, runs in Node.js and
-Deno. The differential-equations leaf of the
-[tangent suite](https://github.com/tangent-to) — MIT-licensed.
+Solve initial-value problems in JavaScript in browsers, Node.js and Deno.
+The solvers use Float64 arithmetic for scalar and vector states.
 
 - **`rk45`** — adaptive Dormand-Prince (scipy's RK45 / MATLAB's ode45):
   5th order with embedded error control, 4th-order dense output, and
@@ -22,6 +21,10 @@ types to learn.
 npm install @tangent.to/ode     # npm
 deno add jsr:@tangent/ode       # Deno / JSR
 ```
+
+The npm package includes TypeScript declarations and the API in `llms.txt`
+and `llms-full.txt`. In a notebook, `await help('rk45')` shows the
+solver options and result fields.
 
 ## Usage
 
